@@ -1,7 +1,7 @@
 # TECHFEST
 ### Proyecto para el TECHFEST 2026 del Tecnológico de Monterrey Campus Hidalgo | Hackathon Python
 
-"En 24 horas, construyas una app en Python que ayude a Protección Civil a responde más rápido a las personas damnificadas"
+"En 24 horas, construyan una app en Python que ayude a Protección Civil a responde más rápido a las personas damnificadas"
 ---
 
 **Situación ficticia:**
